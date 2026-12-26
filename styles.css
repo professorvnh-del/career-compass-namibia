@@ -1,0 +1,164 @@
+:root {
+  font-family: "DM Sans", "Avenir Next", sans-serif;
+  color: #17241f;
+  background: #f6f7f2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --green: #143e31;
+  --muted: #74817a;
+  --line: #e8ebe4;
+  --cream: #f6f7f2;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: var(--cream); }
+button, input { font: inherit; }
+button { cursor: pointer; }
+.app-shell { min-height: 100vh; display: grid; grid-template-columns: 238px minmax(0, 1fr); }
+.sidebar { background: #fff; border-right: 1px solid var(--line); padding: 29px 19px 19px; display: flex; flex-direction: column; min-height: 100vh; position: sticky; top: 0; height: 100vh; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--green); font: 800 20px "Manrope", "Avenir Next", sans-serif; letter-spacing: -1px; padding: 0 5px; }
+.brand-mark { width: 31px; height: 31px; border-radius: 10px; display: grid; place-items: center; color: white; font: 800 17px "Manrope", "Avenir Next", sans-serif; background: var(--green); letter-spacing: 0; }
+.brand-dot { color: #e9a65a; }
+.nav-caption, .eyebrow, .card-kicker, .breadcrumb { font-size: 9px; font-weight: 700; letter-spacing: 1.15px; }
+.nav-caption { color: #a0aaa4; margin: 49px 9px 13px; }
+.nav-list { display: grid; gap: 5px; }
+.nav-link { border: 0; color: #738078; background: transparent; padding: 12px 11px; border-radius: 9px; text-align: left; font-size: 12px; font-weight: 600; display: flex; align-items: center; gap: 12px; }
+.nav-link span { font-size: 17px; width: 18px; text-align: center; }
+.nav-link:hover, .nav-link.active { background: #eff4ef; color: var(--green); }
+.sidebar-note { margin-top: auto; padding: 15px; background: #f6f7f2; border-radius: 12px; }
+.note-icon { color: #d79b50; font-size: 19px; }
+.sidebar-note strong { display: block; margin-top: 9px; font: 700 12px "Manrope", "Avenir Next", sans-serif; line-height: 1.5; }
+.sidebar-note p { color: var(--muted); font-size: 10px; line-height: 1.6; margin: 6px 0 0; }
+.sidebar-footer { color: #98a29c; font-size: 10px; padding: 17px 5px 0; }
+.sidebar-footer span { color: #d9986a; }
+.main-content { min-width: 0; max-width: 1510px; width: 100%; margin: 0 auto; padding: 0 45px 30px; }
+.topbar { height: 73px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); }
+.breadcrumb { color: #9aa39e; font-size: 8px; }
+.breadcrumb span { margin: 0 9px; color: #d2d7d2; }
+.breadcrumb strong { color: #52635a; }
+.topbar-right { display: flex; align-items: center; gap: 15px; }
+.country-pill { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 7px 11px; font-size: 10px; color: #58675e; }
+.country-pill span { color: #5da56a; font-size: 8px; margin-right: 5px; }
+.avatar { width: 30px; height: 30px; display: grid; place-items: center; background: #f3ddc5; color: #765339; border-radius: 50%; font-size: 11px; font-weight: 700; }
+.view-panel { padding-top: 29px; }
+.hidden { display: none !important; }
+.welcome { min-height: 279px; border-radius: 16px; overflow: hidden; background: #f3e8d7; display: grid; grid-template-columns: 1fr 0.9fr; position: relative; }
+.welcome-copy { padding: 37px 0 34px 39px; position: relative; z-index: 1; }
+.eyebrow { color: #8d9b91; margin: 0 0 11px; }
+h1, h2, p { margin-top: 0; }
+h1, h2 { font-family: "Manrope", "Avenir Next", sans-serif; color: #183d31; }
+.welcome h1 { font-size: clamp(29px, 3.2vw, 42px); letter-spacing: -2px; line-height: 1.12; margin: 0 0 12px; }
+.welcome h1 span { color: #c17c43; }
+.welcome-subtitle { max-width: 365px; color: #66746b; font-size: 12px; line-height: 1.75; margin-bottom: 19px; }
+.button { border: 0; border-radius: 7px; padding: 11px 15px; font-size: 11px; font-weight: 700; }
+.button-dark { background: var(--green); color: #fff; }
+.button-dark:hover { background: #205641; }
+.button-dark span { margin-left: 10px; }
+.welcome-art { position: relative; overflow: hidden; }
+.sun { position: absolute; width: 104px; height: 104px; background: #e7ae6b; border-radius: 50%; right: 24%; top: 34px; }
+.hill { position: absolute; width: 135%; height: 150px; border-radius: 50% 50% 0 0; }
+.hill-back { background: #b6c09b; bottom: -58px; left: -5%; transform: rotate(-12deg); }
+.hill-front { background: #79947a; bottom: -95px; left: 17%; transform: rotate(9deg); }
+.path { position: absolute; z-index: 1; width: 92px; height: 182px; border-left: 2px dashed rgba(255,255,255,.72); border-radius: 50%; transform: rotate(30deg); bottom: -55px; right: 39%; }
+.path-two { width: 57px; height: 140px; right: 37%; bottom: -65px; transform: rotate(34deg); }
+.art-star { color: #fff9ec; position: absolute; z-index: 2; }
+.star-one { font-size: 20px; top: 42px; right: 11%; }
+.star-two { font-size: 14px; top: 92px; left: 17%; }
+.art-label { position: absolute; z-index: 2; bottom: 17px; right: 20px; color: rgba(255,255,255,.76); letter-spacing: 1.5px; font-size: 8px; font-weight: 700; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; margin: 31px 1px 14px; }
+.section-heading .eyebrow { margin-bottom: 4px; }
+.section-heading h2, .focus-card h2 { margin: 0; font-size: 18px; letter-spacing: -.6px; }
+.soft-label { color: #8e9b91; font-size: 10px; margin-bottom: 4px; }
+.quick-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.quick-card { min-height: 155px; position: relative; border: 1px solid transparent; border-radius: 12px; padding: 15px 16px; text-align: left; display: flex; flex-direction: column; align-items: flex-start; transition: transform .15s, box-shadow .15s; }
+.quick-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px #1c36200d; }
+.career-card { background: #edf2e8; }
+.university-card { background: #e9eef2; }
+.scholarship-card { background: #f4ede3; }
+.card-icon { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 8px; background: #fff9; color: #4d7157; font-size: 15px; margin-bottom: 12px; }
+.university-card .card-icon { color: #5c6e8a; }
+.scholarship-card .card-icon { color: #ae7641; }
+.card-arrow { position: absolute; top: 16px; right: 16px; color: #718179; font-size: 14px; }
+.card-kicker { color: #87958a; font-size: 8px; margin-bottom: 5px; }
+.quick-card strong { color: #213d31; font: 700 13px "Manrope", "Avenir Next", sans-serif; }
+.card-description { color: #718077; font-size: 10px; line-height: 1.55; margin-top: 6px; max-width: 240px; }
+.bottom-grid { display: grid; grid-template-columns: 1.45fr 1fr; gap: 12px; margin-top: 16px; }
+.focus-card { min-height: 165px; border-radius: 12px; padding: 20px; background: #193e32; color: white; display: flex; justify-content: space-between; align-items: center; }
+.focus-card .eyebrow { color: #a9c2ad; font-size: 8px; }
+.focus-card h2 { color: white; font-size: 17px; margin-bottom: 7px; }
+.focus-card p:not(.eyebrow) { color: #c0d0c4; font-size: 10px; margin-bottom: 14px; }
+.button-light { color: #244b3a; background: #f2f4e9; padding: 9px 12px; }
+.reset-button { border: 0; background: transparent; color: #d5e0d5; font-size: 10px; margin-left: 5px; }
+.timer { width: 92px; height: 92px; position: relative; flex: 0 0 auto; margin: 0 8px; }
+.timer svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.timer circle { fill: none; stroke-width: 4; }
+.timer-track { stroke: #ffffff29; }
+.timer-progress { stroke: #e7b46e; stroke-dasharray: 327; stroke-dashoffset: 0; stroke-linecap: round; transition: stroke-dashoffset .3s; }
+.timer span { position: absolute; inset: 0; display: grid; place-items: center; font: 700 17px "Manrope", "Avenir Next", sans-serif; }
+.reliability-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; display: flex; gap: 11px; padding: 20px 17px; align-items: flex-start; }
+.reliability-icon { flex: 0 0 25px; height: 25px; display: grid; place-items: center; background: #edf3eb; border-radius: 50%; color: #4f825d; font-size: 13px; font-weight: 700; }
+.reliability-card strong { font: 700 11px "Manrope", "Avenir Next", sans-serif; color: #294438; }
+.reliability-card p { color: #758179; font-size: 10px; line-height: 1.65; margin: 6px 0; }
+.data-label { color: #9a8061; font-size: 8px; font-weight: 600; }
+.page-footer { border-top: 1px solid var(--line); color: #9aa39e; font-size: 9px; margin-top: 21px; padding-top: 13px; }
+.page-intro { padding: 31px 0 20px; }
+.page-intro h1 { font-size: 31px; letter-spacing: -1.3px; margin: 0 0 8px; }
+.page-intro p:last-child { color: #718077; font-size: 12px; max-width: 580px; line-height: 1.7; margin: 0; }
+.search-row { display: flex; align-items: center; gap: 15px; margin-bottom: 16px; }
+.search-box { display: flex; align-items: center; gap: 9px; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 0 12px; width: min(440px, 100%); height: 40px; color: #78867c; }
+.search-box span { font-size: 21px; }
+.search-box input { border: 0; outline: 0; width: 100%; font-size: 11px; color: #263d32; background: transparent; }
+.results-count { color: #89968d; font-size: 10px; }
+.notice { border: 1px solid #eadcc4; background: #fbf5e9; color: #765d3c; padding: 11px 13px; border-radius: 8px; font-size: 10px; line-height: 1.6; margin-bottom: 14px; }
+.results-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.result-card { background: white; border: 1px solid var(--line); border-radius: 11px; padding: 17px; min-height: 170px; }
+.result-card-top { display: flex; justify-content: space-between; gap: 10px; }
+.result-card h2 { font-size: 15px; margin: 0 0 6px; letter-spacing: -.3px; }
+.result-card p { color: #758179; font-size: 10px; line-height: 1.65; margin: 0; }
+.result-tag { white-space: nowrap; border-radius: 20px; padding: 5px 8px; height: fit-content; background: #eff4ed; color: #577359; font-size: 8px; }
+.result-meta { margin-top: 13px; padding-top: 11px; border-top: 1px solid #f0f1ed; color: #78857c; font-size: 9px; line-height: 1.6; }
+.result-meta strong { color: #52645a; }
+.source-link { display: inline-block; margin-top: 8px; color: #336c52; font-size: 9px; text-decoration: none; font-weight: 700; }
+.source-link:hover { text-decoration: underline; }
+.empty-state { color: #748178; font-size: 12px; padding: 26px 0; grid-column: 1/-1; }
+
+@media (max-width: 900px) {
+  .app-shell { grid-template-columns: 190px minmax(0, 1fr); }
+  .main-content { padding: 0 25px 24px; }
+  .welcome { grid-template-columns: 1fr .75fr; }
+  .welcome-copy { padding-left: 27px; }
+  .bottom-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 650px) {
+  .app-shell { display: block; }
+  .sidebar { height: auto; min-height: 0; padding: 12px 14px 0; position: sticky; top: 0; z-index: 5; border-right: 0; border-bottom: 1px solid var(--line); }
+  .brand { font-size: 17px; }
+  .brand-mark { width: 27px; height: 27px; }
+  .nav-caption, .sidebar-note, .sidebar-footer { display: none; }
+  .nav-list { display: flex; gap: 2px; overflow-x: auto; margin-top: 9px; }
+  .nav-link { white-space: nowrap; padding: 9px 10px; font-size: 10px; gap: 6px; }
+  .nav-link span { font-size: 14px; width: auto; }
+  .main-content { padding: 0 16px 23px; }
+  .topbar { height: 51px; }
+  .country-pill { font-size: 9px; padding: 6px 8px; }
+  .topbar-right { gap: 8px; }
+  .view-panel { padding-top: 17px; }
+  .welcome { grid-template-columns: 1fr; min-height: 265px; }
+  .welcome-copy { padding: 27px 22px 35px; }
+  .welcome h1 { font-size: 34px; }
+  .welcome-subtitle { max-width: 320px; font-size: 11px; }
+  .welcome-art { position: absolute; right: 0; bottom: 0; width: 49%; height: 115px; opacity: .8; }
+  .sun { width: 57px; height: 57px; top: 1px; right: 23%; }
+  .hill { height: 90px; }
+  .section-heading { margin-top: 25px; }
+  .quick-grid { grid-template-columns: 1fr; gap: 8px; }
+  .quick-card { min-height: 127px; }
+  .card-icon { margin-bottom: 8px; }
+  .bottom-grid { margin-top: 12px; }
+  .focus-card { padding: 16px; min-height: 155px; }
+  .timer { width: 77px; height: 77px; margin: 0; }
+  .timer span { font-size: 14px; }
+  .results-grid { grid-template-columns: 1fr; }
+  .page-intro { padding-top: 25px; }
+  .page-intro h1 { font-size: 27px; }
+}
